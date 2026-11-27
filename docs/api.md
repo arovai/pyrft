@@ -53,3 +53,14 @@ tail convention, mask provenance, and any voxel count with pipeline outputs.
 A critical threshold can fail even when evaluating a probability at a supplied
 height is possible. Finite numerical output does not guarantee that high-threshold
 RFT assumptions are appropriate for the data.
+
+## Volumetric neuroimaging
+
+`threshold_map` accepts 3D arrays/NIfTI images and an explicit mask. It returns a
+`MapThresholdResult` with a threshold, thresholded map/image, and JSON-compatible
+metadata. Supply FWHM, GLM residuals, or explicitly enable approximate map-only
+smoothness estimation. See [the neuroimaging guide](neuroimaging.md) for signatures,
+units, preprocessing requirements, geometry and estimator equations.
+
+Lower-level helpers: `mask_geometry`, `resels_from_mask`,
+`estimate_smoothness_residuals`, `estimate_smoothness_map`.

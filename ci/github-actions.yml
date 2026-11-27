@@ -16,7 +16,7 @@ jobs:
       - name: Test installed wheel outside checkout
         shell: bash
         run: |
-          python -m pip install dist/*.whl
+          python -m pip install dist/*.whl nibabel
           cp -R tests "$RUNNER_TEMP/pyrft-tests"
           cd "$RUNNER_TEMP"
           python -m pytest pyrft-tests

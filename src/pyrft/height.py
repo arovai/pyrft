@@ -143,6 +143,7 @@ def height_threshold(alpha, resels, stat="Z", df=None, voxels=None, *, method="r
     _resels(resels)
     if not np.isfinite(alpha) or not 0 < alpha <= 0.1:
         raise ValueError("alpha must lie in (0, 0.1]")
+
     def f(u):
         return height_probability(u, resels, stat, df, voxels)["p_rft"] - alpha
 

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyrft"
-version = "0.1.0"
+version = "0.2.0"
 description = "Transparent random field theory height inference for Z and T fields"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -18,7 +18,11 @@ classifiers = [
 ]
 
 [project.optional-dependencies]
-test = ["pytest>=7"]
+test = ["pytest>=7", "nibabel>=5"]
+nifti = ["nibabel>=5"]
+
+[project.scripts]
+pyrft-threshold = "pyrft.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/arovai/pyrft"
