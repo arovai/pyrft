@@ -1,0 +1,10 @@
+pyrft includes Python adaptations of numerical algorithms from SPM25.01.02.
+Original source: https://github.com/spm/spm/tree/25.01.02
+Copyright (C) 1993-2022 Wellcome Centre for Human Neuroimaging.
+Relevant original authors: Karl Friston, Thomas Nichols, Guillaume Flandin,
+and Andrew Holmes. Python adaptations and repository infrastructure: 2026.
+
+Adapted algorithms include EC densities, EC/Poisson height probabilities,
+RFT/Bonferroni selection, and beta-CDF bisection for T quantiles.
+RFT threshold inversion uses Brent's method rather than the original Newton method.
+Distributed under GPL-2.0-only. This is not an official SPM distribution.

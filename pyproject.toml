@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyrft"
+version = "0.1.0"
+description = "Transparent random field theory height inference for Z and T fields"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "scipy>=1.9"]
+license = {text = "GPL-2.0-only"}
+authors = [{name = "Antonin Rovai"}]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/arovai/pyrft"
+Documentation = "https://github.com/arovai/pyrft/tree/main/docs"
+Issues = "https://github.com/arovai/pyrft/issues"
+"External comparisons" = "https://github.com/arovai/pyrft-spm-validation"
+
+[tool.setuptools]
+license-files = ["LICENSE", "NOTICE"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
